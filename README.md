@@ -74,4 +74,4 @@ RUN --mount=type=cache,target=/root/.cache/uv,sharing=locked \
 
 - [Dockerイメージの公開 - GitHub Docs](https://docs.github.com/ja/actions/publishing-packages/publishing-docker-images)
 
-2026/08/01
+2026/12/14
